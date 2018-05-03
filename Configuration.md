@@ -1,6 +1,6 @@
 FarLandsAgain will by default ignore any world not specified in the config file. 'enabled' is the only setting required; all other settings have built-in defaults that will be used if you do not put them in the config.
 
-If you need an extra copy of the base config file you can get it here: [config.yml](https://raw.githubusercontent.com/OtakuMegane/FarLandsAgain/master/config.yml)
+If you need an extra copy of the base config file you can get it here: [config.yml](https://raw.githubusercontent.com/OtakuMegane/FarLandsAgain/master/FarLandsAgain/src/main/resources/config.yml)
 
 Please note that if you set the Far Lands to begin close to spawn, the initial spawn chunk will generate normally. It is unknown exactly why this happens and there is no known way to prevent it. If you have a plugin such as WorldEdit however you can regenerate the chunk and it will match up with the rest.
 
